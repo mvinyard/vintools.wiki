@@ -115,9 +115,9 @@ conda activate mev_dev
 
 Then download the [`setup.sh`](https://github.com/mvinyard/vintools/wiki/setup.sh) script to get started. This script will be version-controlled and will contain a useful set of packages, most from Conda.
 
-<br><br>
-
 Finally, enable jupyter to find your specific environment to run an environment-contained kernel in a jupyter notebook. 
 ```
 conda install -c conda-forge nb_conda_kernels -y
 ```
+
+<br><br>
