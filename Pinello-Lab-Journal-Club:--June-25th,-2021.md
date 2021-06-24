@@ -1,11 +1,7 @@
-# Pinello Lab Journal Club
-
-June 25th, 2021
-
 ## Featured paper: 
 <a href="https://www.sciencedirect.com/science/article/pii/S1535610821002713#app2">**Single-cell lineage tracing of metastatic cancer reveals selection of hybrid EMT states**</a>
 
-![graphical_abstract](https://i.imgur.com/W5MdSSr.png)
+![graphical_abstract](https://i.imgur.com/9ucen43.png)
 
 ## Links:
 Associated code: <a href="https://github.com/ksimeono/macsGESTALT">ksimeono/macsGESTALT</a>
