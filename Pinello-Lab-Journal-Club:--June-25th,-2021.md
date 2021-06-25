@@ -4,6 +4,8 @@
 ![graphical_abstract](https://i.imgur.com/9ucen43.png)
 
 ## Links:
+[Lab Meeting slides](https://github.com/mvinyard/vintools/blob/main/documents/pinello_lab_meeting_journalclub_25JUNE2021.pdf)
+
 Associated code: <a href="https://github.com/ksimeono/macsGESTALT">ksimeono/macsGESTALT</a>
 
 macsGESTALT viz website: <a href="https://macsgestalt.mckennalab.org/">link</a>
