@@ -1,8 +1,8 @@
 Welcome to the vintools wiki!
 
 ## Getting started
-- [Setting up a Google VM](https://github.com/mvinyard/vintools/wiki/google_vm)
-- [Tutorial: add shortcut access to Jupyter Notebooks
+- [Set up a Google VM](https://github.com/mvinyard/vintools/wiki/Getting-started-with-a-new-Google-VM)
+- [Add shortcut access to Jupyter Notebooks
 ](https://github.com/mvinyard/vintools/wiki/Tutorial:-add-shortcut-access-to-Jupyter-Notebooks)
 
 ## Workflows
