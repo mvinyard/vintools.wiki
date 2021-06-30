@@ -111,7 +111,7 @@ conda create -n mev_dev python=3.8 jupyter -y`
 conda activate mev_dev
 ```
 
-Then download the [`setup.sh`](https://github.com/mvinyard/vintools/blob/main/scripts/setup_vm.sh) script to get started. This script will be version-controlled and will contain a useful set of packages, most from Conda.
+Then download the [`vm_setup.sh`](https://github.com/mvinyard/vintools/blob/main/scripts/vm_setup.sh) script to get started. This script will be version-controlled and will contain a useful set of packages, most from Conda.
 
 Finally, enable jupyter to find your specific environment to run an environment-contained kernel in a jupyter notebook. 
 ```
