@@ -45,11 +45,12 @@ In general, once I've set up a VM or project space of some sort, I tend to find 
 
 The goal of this organization is reproducibility and minimizing the toll taken on one's mind to remember how and where they did specific analyses. This is particularly useful when managing more than one project simultaneously. 
 
-**Download**: I've written an **[automated script](https://github.com/mvinyard/vintools/blob/main/scripts/deploy_project_structure.sh)** to set up this structure automatically. Simply download to your home directory and run using:
+**Download**: I've written an **[automated script](https://github.com/mvinyard/vintools/blob/main/scripts/vm_setup.sh)** within the **`vm_setup.sh`** script to create this structure. Simply download to your home directory and run using:
+
 ```bash
-wget https://github.com/mvinyard/vintools/blob/main/scripts/deploy_project_structure.sh
-bash deploy_project_structure.sh # moved to ~/scripts at the end of deployment
+bash vm_setup.sh # moved to ~/scripts at the end of deployment
 ```
+See more about setting a [Google VM](https://github.com/mvinyard/vintools/wiki/Getting-started-with-a-new-Google-VM). 
 
 ### data
 - All raw data should go here (even if temporarily) and separated into it's own directory. Keep in mind that it's important to preserve the original state of the data - you do not want to make changes to the original data (or more likely, associated author-generated scripts, etc.). It's always better to make a copy. 
