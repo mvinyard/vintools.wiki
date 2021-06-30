@@ -1,5 +1,3 @@
-# Tutorial: add shortcut access to Jupyter Notebooks
----
 1. Install the necessary dependencies.
 * Install [**port-for**](https://pypi.org/project/port-for/) using pip and install [**jupyter notebook**](https://jupyter.org/install) and [**nb_conda_kernels**](https://anaconda.org/conda-forge/nb_conda_kernels) using Anaconda.
 ```bash
@@ -35,7 +33,37 @@ source ~/.bashrc
 jp
 ```
 
+This will prompt you with the following message:
+
+```
+Enter the following command in the ~C ssh menu:
+-L 80008:localhost:80008
+[I 16:22:04.674 NotebookApp] [nb_conda_kernels] enabled, 2 kernels found
+[I 16:22:04.915 NotebookApp] Serving notebooks from local directory: /home/mvinyard/
+[I 16:22:04.916 NotebookApp] Jupyter Notebook 6.4.0 is running at:
+[I 16:22:04.916 NotebookApp] http://127.0.0.1:80008/?token=[secure_URL]
+[I 16:22:04.916 NotebookApp]  or http://127.0.0.1:80008/?token=[secure_URL]
+[I 16:22:04.916 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[C 16:22:04.919 NotebookApp] 
+    
+    To access the notebook, open this file in a browser:
+        file:///home/mvinyard/.local/share/jupyter/runtime/nbserver-7032-open.html
+    Or copy and paste one of these URLs:
+        http://127.0.0.1:80008/?token=[secure_URL]
+     or http://127.0.0.1:80008/?token=[secure_URL]
+```
+Where `80008` is a spontaneously-generated, unique hosting channel. I.e., the equivalent channel for any specific deployment of this tutorial will be unique. 
+
+### To access:
+Once prompted, there are two simple steps you must follow:
+1. Copy -L 80008:localhost:80008
+2. Type: `~` and then `C` (as in capital-C or `shift-C`)
+3. Copy-paste the URL at the very bottom of the prompt into a web browser.
+
 ***pro-tip***: use a `tmux` session (simply type: **`tmux`**, see [this resource](https://tmuxcheatsheet.com/) for more details) to launch your jupyter session such that you can use jupyter and the command line simultaneously. This comes in handy when you are multi-tasking or need to use the command line at random. 
+
+Once this page loads, click on the drop-down menu at the top-right. You should see python (and any other available language kernels) associated with the enivronment (ex:`your_env`) for which jupyter kernels are enabled. The star indicates the environment from which jupyter notebooks were launched:
+<img src="https://i.imgur.com/5n5D7oO.png" alt="jupyter_env" width="400"/>
 
 ---
 *note*: at the time of writing, the **port-for**, **jupyter notebook**, and **nb_conda_kernels** dependencies must be installed in the environment where you wish to launch jupyter.
