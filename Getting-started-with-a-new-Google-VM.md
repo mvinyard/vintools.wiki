@@ -3,7 +3,7 @@ Start by downloading the latest version of [Anaconda](https://www.anaconda.com/p
 - Scroll down to the "anaconda installers" section and right-click and copy the link to the web address for: 64-Bit (x86) Installer (529 MB). Then use `wget [copied link address]`:
 
 ```
-wget https://repo.anaconda.com/archive/Anaconda3-2020.11-Linux-x86_64.sh
+wget https://repo.anaconda.com/archive/Anaconda3-2021.05-Linux-x86_64.sh # updated June 30, 2021
 ```
 Next, launch the installer shell script by using `bash [ script.sh]`:
 ```
