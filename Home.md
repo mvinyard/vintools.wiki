@@ -8,5 +8,6 @@ Welcome to the vintools wiki!
 
 ## Workflows
 
-## Presentations
+## Presentations and writing
+- [Lab Meeting Presentations]()
 - [Keynote template](https://github.com/mvinyard/vintools/wiki/keynote_template)
