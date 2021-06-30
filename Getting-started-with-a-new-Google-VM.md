@@ -1,5 +1,3 @@
-# Getting started with a new Google VM
-
 ## Installing Anaconda
 Start by downloading the latest version of [Anaconda](https://www.anaconda.com/products/individual). 
 - Scroll down to the "anaconda installers" section and right-click and copy the link to the web address for: 64-Bit (x86) Installer (529 MB). Then use `wget [copied link address]`:
