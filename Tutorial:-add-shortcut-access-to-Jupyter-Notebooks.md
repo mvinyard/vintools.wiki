@@ -62,7 +62,8 @@ Once prompted, there are two simple steps you must follow:
 
 ***pro-tip***: use a `tmux` session (simply type: **`tmux`**, see [this resource](https://tmuxcheatsheet.com/) for more details) to launch your jupyter session such that you can use jupyter and the command line simultaneously. This comes in handy when you are multi-tasking or need to use the command line at random. 
 
-Once this page loads, click on the drop-down menu at the top-right. You should see python (and any other available language kernels) associated with the enivronment (ex:`your_env`) for which jupyter kernels are enabled. The star indicates the environment from which jupyter notebooks were launched:
+Once this page loads, click on the drop-down menu at the top-right. You should see python (and any other available language kernels) associated with the environment (ex:`your_env`) for which jupyter kernels are enabled. The star indicates the environment from which jupyter notebooks were launched:
+
 <img src="https://i.imgur.com/5n5D7oO.png" alt="jupyter_env" width="400"/>
 
 ---
