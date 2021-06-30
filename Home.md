@@ -7,7 +7,9 @@ Welcome to the vintools wiki!
 - [How to organize a software project](https://github.com/mvinyard/vintools/wiki/How-to-organize-a-software-project)
 
 ## Workflows
+- [coming soon]
 
 ## Presentations and writing
-- [Lab Meeting Presentations]()
+- [Lab Meeting Presentations](https://github.com/mvinyard/vintools/tree/main/documents/journal_clubs/)
+    - [macsGESTALT and lineage tracing](https://github.com/mvinyard/vintools/tree/main/documents/journal_clubs/lineage_tracing)
 - [Keynote template](https://github.com/mvinyard/vintools/wiki/keynote_template)
