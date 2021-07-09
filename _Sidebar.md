@@ -1,0 +1,15 @@
+# vintools wiki menu
+
+## Getting started
+- [Set up a Google VM](https://github.com/mvinyard/vintools/wiki/Getting-started-with-a-new-Google-VM)
+- [Add shortcut access to Jupyter Notebooks](https://github.com/mvinyard/vintools/wiki/Tutorial:-add-shortcut-access-to-Jupyter-Notebooks)
+- [Preparing an R kernel for Jupyter Notebook](https://github.com/mvinyard/vintools/wiki/Preparing-an-R-kernel-for-Jupyter-Notebook)
+- [How to organize a software project](https://github.com/mvinyard/vintools/wiki/How-to-organize-a-software-project)
+
+## Workflows
+- [coming soon]
+
+## Presentations and writing
+- [Lab Meeting Presentations](https://github.com/mvinyard/vintools/tree/main/documents/journal_clubs/)
+    - [macsGESTALT and lineage tracing](https://github.com/mvinyard/vintools/tree/main/documents/journal_clubs/lineage_tracing)
+- [Keynote template](https://github.com/mvinyard/vintools/wiki/keynote_template)
