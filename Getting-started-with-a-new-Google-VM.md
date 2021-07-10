@@ -7,7 +7,7 @@ wget https://repo.anaconda.com/archive/Anaconda3-2021.05-Linux-x86_64.sh # updat
 ```
 Next, launch the installer shell script by using `bash [ script.sh]`:
 ```
-bash Anaconda3-2020.11-Linux-x86_64.sh
+bash Anaconda3-2021.05-Linux-x86_64.sh
 ```
 
 hit enter a bunch of times to scroll through the terms and information associated with the download until you get to the following prompt:
