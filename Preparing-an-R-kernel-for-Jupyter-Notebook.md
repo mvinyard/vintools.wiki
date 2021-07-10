@@ -19,9 +19,9 @@ The two main [requirements](https://irkernel.github.io/requirements/) for workin
 ```BASH
 # execute in your command line: 
 conda install -c conda-forge notebook -y
+conda install nb_conda_kernels -y
 conda install -c conda-forge r-base -y
 ```
-
 
 We should check to make sure R is installed in the correct location, using the following command:
 ```BASH
@@ -86,6 +86,12 @@ A quick, final, and important step to make IRkernel available to Jupyter Noteboo
 # step 3
 IRkernel::installspec()
 ```
+
+Finally, for reasons I do not understand, the R kernels specific to conda environments did not show up until I ran the following:
+```
+conda install -n r_env r-irkernel -y
+```
+***Note:*** *r_env should be the name of your R environment*
 
 ### Done!
 Now launch your jupyter notebooks and in the dropdown menu to open a new notebook, select: **R [conda env:r_env]** and you should be all set to use the R kernel in Jupyter notebooks! 
