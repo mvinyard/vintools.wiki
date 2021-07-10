@@ -99,7 +99,7 @@ Type `yes` and hit enter. Congrats, you've now installed Anaconda3 and we're rea
 
 First we need to update our `.bashrc` by running
 ```
-source ~/.bashrc`. 
+source ~/.bashrc
 ```
 
 ## Creating a virtual environment
