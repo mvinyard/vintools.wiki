@@ -18,7 +18,7 @@ wget https://raw.githubusercontent.com/mvinyard/vintools/main/scripts/R_Jupyter_
 
 Depending on the version of Conda you're working with, the execution of the `conda activate <env>` may differ by context - everything you need should be explained by this [Stack Overflow post](https://stackoverflow.com/questions/55507519/python-activate-conda-env-through-shell-script). I used the following command succesfully:
 ```
-source R_Jupyter_nb_quick_setup.sh
+source R_Jupyter_nb_quick_setup.sh <R-env-name>
 ```
 
 ## Step-by-step setup
