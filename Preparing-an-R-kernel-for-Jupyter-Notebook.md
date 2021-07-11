@@ -14,12 +14,12 @@ I've assembled a shell script to install the following packages in with one step
 
 To download the quick-setup script:
 ```bash
-wget 
+wget https://raw.githubusercontent.com/mvinyard/vintools/main/scripts/R_Jupyter_nb_quick_setup.sh .
 ```
 
 Depending on the version of Conda you're working with, the execution of the `conda activate <env>` may differ by context - everything you need should be explained by this [Stack Overflow post](https://stackoverflow.com/questions/55507519/python-activate-conda-env-through-shell-script). I used the following command succesfully:
 ```
-source 
+source R_Jupyter_nb_quick_setup.sh
 ```
 
 ## Step-by-step setup
