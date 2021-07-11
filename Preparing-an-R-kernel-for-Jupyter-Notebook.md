@@ -6,9 +6,8 @@ The goal of this tutorial is to guide one through setting up a working R environ
 
 I have tested this workflow in multiple environments, most importantly a completely fresh Ubuntu (20.04 LTS) Google VM with **no prior dependencies** installed. For context and clarity, this tutorial was entirely developed using the **Ubuntu 20.04 LTS distribution of linux**. 
 
-
 ## Quick-setup
-I've assembled a shell script to install the following packages in with one step (downloadable here). However, these steps are likely susceptible to version-related inconsistencies and it will be easier to understand what went wrong, if run step-by-step.
+I've assembled a shell script to install the following packages in with one step ([downloadable here](https://raw.githubusercontent.com/mvinyard/vintools/main/scripts/R_Jupyter_nb_quick_setup.sh)). However, these steps are likely susceptible to version-related inconsistencies and it will be easier to understand what went wrong, if run step-by-step.
 
 To download the quick-setup script:
 ```bash
@@ -53,18 +52,20 @@ This should produce something akin to the following:
 ```
 The important part is that the `R` folder is located within the correct environment bin: `[/home/user/anaconda3]/r_env/bin/R`
 
+### (Step 3) Install port access to Jupyter notebooks
+
 The other requirements for this setup is a means of accessing Jupyter Notebooks, which is covered extensively here: [**Tutorial: add shortcut access to Jupyter Notebooks**](https://github.com/mvinyard/vintools/wiki/Tutorial:-add-shortcut-access-to-Jupyter-Notebooks). If this is already complete, just make sure that `port_for` is installed **within the environment from which you plan to launch** jupyter notebooks using the `jp` shortcut. To install `port_for` from pip:
 ```bash 
 pip install port_for
 ```
 
 
-### Installing IRkernel from source 
+### (Step 4) Install IRkernel from source 
 
 Through trial and error (not necessarily exhuastive), I've come to realize that installing IRkernel [from source](https://irkernel.github.io/installation/#source-panel). Make sure you're following along the [linux panel](https://irkernel.github.io/installation/#linux-panel). This installation of dependencies is the first command in that guide (for Ubuntu and Debian distributions):
 
 ```bash 
-# step 1
+# step 4.1
 # execute in your command line: 
 sudo apt-get update
 sudo apt-get install libzmq3-dev libcurl4-openssl-dev libssl-dev jupyter-core jupyter-client
@@ -98,16 +99,19 @@ Make note of the R version that is printed above. It is important that it is R v
 
 Now let's get on with the last two steps from the IRkernel installation instructions: 
 ```R
-# step 2
+# step 4.2
 install.packages(c('repr', 'IRdisplay', 'IRkernel'), type = 'source')
 ```
 
 A quick, final, and important step to make IRkernel available to Jupyter Notebooks:
 ```R
-# step 3
+# step 4.3
 IRkernel::installspec()
 ```
 That's it for commands in R. Close the R session using `q()`.
+
+### (Step 5) Install remaining required conda packages
+These packages will ensure crosstalk between the IRkernel, the specific conda environment, and Jupyter notebooks. Though the installation of `r-irkernel` through two avenues seems confusing, I've found that these are required (in this order). 
 
 ```bash
 conda install -n seurat r-irkernel -y
