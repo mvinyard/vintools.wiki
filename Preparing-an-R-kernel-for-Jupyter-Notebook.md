@@ -1,3 +1,5 @@
+## Introduction
+
 The goal of this tutorial is to guide one through setting up a working R environment, functional with jupyter notebooks in linux. I and seemingly many others (based on many Google results) have found setting up an R kernel in jupyter notebooks to be quite challenging. These difficulties motivated writing this tutorial. I hope it's helpful and any feedback would be greatly appreciated, especially if someone has developed a simpler alternative. 
 
 
