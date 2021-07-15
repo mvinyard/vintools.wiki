@@ -9,7 +9,7 @@ conda install -c conda-forge nb_conda_kernels -y
 
 2. To edit your `.bashrc`, in the command-line type: 
 ```bash
-nano ~/.basrhc
+nano ~/.bashrc
 ```
 3. Scroll to the bottom of the bashrc (you can use your mouse scroller) and copy-paste the following code snippet into your `.bashrc`:
 
