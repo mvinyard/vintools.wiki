@@ -116,7 +116,7 @@ That's it for commands in R. Close the R session using `q()`.
 These packages will ensure crosstalk between the IRkernel, the specific conda environment, and Jupyter notebooks. Though the installation of `r-irkernel` through two avenues seems confusing, I've found that these are required (in this order). 
 
 ```bash
-conda install -n seurat r-irkernel -y
+conda install -n r_env r-irkernel -y
 ```
 The above step will search for conflicts (and may find some). This could take a few minutes and that's fine. **Output**:
 
@@ -127,7 +127,7 @@ Finally, make all conda environment kernels available to Jupyter notebooks:
 conda install nb_conda_kernels -y
 ```
 >Executing transaction: | Enabling nb_conda_kernels...
->CONDA_PREFIX: /home/mvinyard/.anaconda3/envs/seurat
+>CONDA_PREFIX: /home/mvinyard/.anaconda3/envs/r_env
 >Status: enabled
 >
 >done
