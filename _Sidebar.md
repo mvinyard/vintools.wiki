@@ -12,7 +12,7 @@
 ## Workflows
 - [coming soon]
 
-## Presentations and writing
+## Presentations and science writing
 - [Lab Meeting Presentations](https://github.com/mvinyard/vintools/tree/main/documents/journal_clubs/)
     - [macsGESTALT and lineage tracing](https://github.com/mvinyard/vintools/tree/main/documents/journal_clubs/lineage_tracing)
 - [Keynote template](https://github.com/mvinyard/vintools/wiki/keynote_template)
