@@ -6,6 +6,9 @@
 - [Preparing an R kernel for Jupyter Notebook](https://github.com/mvinyard/vintools/wiki/Preparing-an-R-kernel-for-Jupyter-Notebook)
 - [How to organize a software project](https://github.com/mvinyard/vintools/wiki/How-to-organize-a-software-project)
 
+## Other useful know-hows
+- [How to permanently authenticate a Github Repository](https://)
+
 ## Workflows
 - [coming soon]
 
