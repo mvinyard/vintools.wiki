@@ -7,7 +7,7 @@ Welcome to the vintools wiki!
 - [How to organize a software project](https://github.com/mvinyard/vintools/wiki/How-to-organize-a-software-project)
 
 ## Other useful know-hows
-- [How to permanently authenticate a Github repository](https://github.com/mvinyard/vintools/wiki/How-to-permanently-authenticate-a-Github-Repository)
+- [How to permanently authenticate a GitHub repository](https://github.com/mvinyard/vintools/wiki/How-to-permanently-authenticate-a-Github-Repository)
 
 ## Workflows
 - [coming soon]
