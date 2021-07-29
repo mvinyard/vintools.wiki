@@ -106,7 +106,7 @@ source ~/.bashrc
 
 Now create a virtual environment to keep your work contained and reproducible: 
 ```
-conda create -n mev_dev python=3.8 jupyter -y`
+conda create -n mev_dev python=3.8 jupyter -y
 
 conda activate mev_dev
 ```
