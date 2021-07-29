@@ -36,7 +36,7 @@ conda activate r_env
 ```
 
 ### (Step 2) Install the IRkernel dependencies
-The two main [requirements](https://irkernel.github.io/requirements/) for working with R in a jupyter notebook are to have (1) [Jupyter notebooks](https://https://jupyter.org/install) installed and (2) [R-base](https://conda install -c conda-forge r-base). The following installation of R will (should) provide you with R version 4.1. 
+The two main [requirements]("https://irkernel.github.io/requirements/") for working with R in a jupyter notebook are to have (1) [Jupyter notebooks]("https://https://jupyter.org/install") installed and (2) [R-base]("https://conda install -c conda-forge r-base"). The following installation of R will (should) provide you with R version 4.1. 
 ```bash 
 # execute in your command line: 
 conda install -c conda-forge notebook -y
