@@ -10,7 +10,8 @@ Welcome to the vintools wiki!
 - [How to permanently authenticate a GitHub repository](https://github.com/mvinyard/vintools/wiki/How-to-permanently-authenticate-a-Github-Repository)
 
 ## Workflows
-- [coming soon]
+- [Scorch](https://github.com/mvinyard/vintools/tree/main/vintools/single_cell/_Scorch_Module)
+    - Adjustable *Scanpy* preprocessing recipe with pytorch-Harmony implementation
 
 ## Presentations and science writing
 - [Lab Meeting Presentations](https://github.com/mvinyard/vintools/tree/main/documents/journal_clubs/)
