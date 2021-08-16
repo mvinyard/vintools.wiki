@@ -132,6 +132,16 @@ conda install nb_conda_kernels -y
 >
 >done
 
+**Common error**:
+*If you run into a compiler / python version compatibility issue with this step, try running:*
+```bash=
+conda install python=3.8 -y
+```
+and then re-run:
+```bash=
+conda install nb_conda_kernels -y
+```
+
 ### Done!
 Now launch jupyter and in the dropdown menu to open a new notebook, select: **R [conda env:<r_env>]**. Once the notebook kernel loads, try executing a simple cell with predictable output to ensure all is working properly. Now you should be all set to use the R kernel in Jupyter notebooks!
 
