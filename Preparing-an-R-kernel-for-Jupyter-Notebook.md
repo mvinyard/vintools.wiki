@@ -141,6 +141,7 @@ and then re-run:
 ```bash=
 conda install nb_conda_kernels -y
 ```
+*additional note*: this may mean you have to re-install port-for via pip as above. 
 
 ### Done!
 Now launch jupyter and in the dropdown menu to open a new notebook, select: **R [conda env:<r_env>]**. Once the notebook kernel loads, try executing a simple cell with predictable output to ensure all is working properly. Now you should be all set to use the R kernel in Jupyter notebooks!
