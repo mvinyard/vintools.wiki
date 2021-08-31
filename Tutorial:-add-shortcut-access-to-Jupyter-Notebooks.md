@@ -32,6 +32,7 @@ source ~/.bashrc
 ```bash
 jp
 ```
+(You'll have to reactivate your conda environment first)
 
 This will prompt you with the following message:
 
