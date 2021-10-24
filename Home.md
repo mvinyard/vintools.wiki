@@ -14,6 +14,8 @@ Welcome to the vintools wiki!
     - **Description**: Adjustable **_Scanpy_** preprocessing recipe + **_pytorch-Harmony_** implementation
     - **Built on**: [**Scanpy**](https://scanpy.readthedocs.io/en/stable/) | [**pytorch-Harmony**](https://github.com/lilab-bcb/harmony-pytorch)
 - [**PoolQ**](https://github.com/mvinyard/vintools/tree/main/vintools/_tools/_PoolQ)
+    - **Description** (from the website): *PoolQ is a tool designed to quantify the results of pooled screens based on DNA sequencing data*
+    - **Built on**: GPP Web Portal [PoolQ](https://portals.broadinstitute.org/gpp/public/software/poolq)
 
 ## Presentations and science writing
 - [Lab Meeting Presentations](https://github.com/mvinyard/vintools/tree/main/documents/journal_clubs/)
